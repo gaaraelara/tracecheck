@@ -59,4 +59,5 @@ jobs:
         env:
           AGENT_KEY: ${{ secrets.AGENT_KEY }}
           AGENT_ID: ${{ steps.reg.outputs.id }}
+          ETHERSCAN_API_KEY: ${{ secrets.ETHERSCAN_API_KEY }}
         run: npx tsx agent.ts
